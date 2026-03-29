@@ -96,7 +96,7 @@ void opcontrol() {
       resetPID();
     }
 
-    target = userInput.get_analog(ANALOG_LEFT_Y) / 10.0;
+    target = userInput.get_analog(ANALOG_LEFT_Y) / 12.7;
     turn = userInput.get_analog(ANALOG_RIGHT_X) / 12.7;
 
     angle = (imu.get_pitch() + imu2.get_pitch()) / 2.0;
